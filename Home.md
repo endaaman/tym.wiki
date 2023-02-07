@@ -8,7 +8,7 @@ $ sudo apt install libgtk-3-dev libvte-2.91-dev liblua5.3-dev
 
 ## Build options
 
-## Enable Lua JIT
+### Enable Lua JIT
 
 Just add `--enable-luajit` option when building.
 
@@ -20,11 +20,9 @@ $ ./configure --enable-luajit
 </details>
 
 
-## Enable sixel support(for Arch Linux users)
+### Enable sixel support(for Arch Linux users)
 
-### Build latest VTE with sixel support enabled
-
-Install latest VTE.
+At first, build latest VTE with sixel support enabled.
 
 ```
 $ yay -S vte3-git --editmenu
@@ -39,4 +37,4 @@ prepare() {
 }
 ```
 
-And you should install `tym-git` package, since new features about sixel will always be on HEAD.
+And rebuild `tym`.
